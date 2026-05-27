@@ -1,0 +1,35 @@
+.home h1{
+    font-family: cursive;
+    font-style: italic;
+    color: lightcyan;
+    font-size: 20px;
+    display: inline-block;
+    padding: 20px;
+    margin: 20px;
+    background-color: black;
+    border: 2px solid lightblue;
+}
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid lightblue;
+    box-shadow: 5px 5px 10px lightblue;
+    margin: 10px;
+    padding: 10px;
+    border-style:double;
+    
+    background-size: cover;
+}
+.home p{
+    font-family:sans-serif;
+    font-style: italic;
+    color: lightcyan;
+    font-size: 20px;
+    display: inline-block;
+    flex-direction: row;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid lightblue;
+}

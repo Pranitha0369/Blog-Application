@@ -1,0 +1,23 @@
+.nav{
+    text-align: center;
+    background-color: #333;
+    padding: 10px;
+    border: 5px solid lightgray;
+    border-style:dashed;
+    margin: 20px;
+    display:inline-flex;
+}
+.nav ul{
+    display: flex;
+    padding: 10px;
+    margin:10px;
+    gap: 30px;
+    text-shadow: 2px 2px 4px #000000;
+    border:5px solid #555;
+    border-radius: 3px;
+    background-color: #555;
+}
+.nav ul li{
+    display: inline-flex;
+    text-shadow: 2px 2px 4px #000000;
+}
